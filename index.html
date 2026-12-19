@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>wingly · Your finance freedom</title>
+  <meta name="description" content="Virtual cards in 10 minutes and bills split with friends. Give your money wings.">
+  <meta name="theme-color" content="#5e0a08">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- shared SVG defs: cloud puff shading -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="puff" cx="38%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#fff4f6"/>
+      <stop offset=".85" stop-color="#f3dcf4"/>
+      <stop offset="1" stop-color="#dcc3fb"/>
+    </radialGradient>
+    <radialGradient id="puffWarm" cx="40%" cy="28%" r="72%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#fff1ef"/>
+      <stop offset=".9" stop-color="#f7cfcb"/>
+      <stop offset="1" stop-color="#eeb3ae"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <symbol id="cloud" viewBox="0 0 400 220">
+      <g filter="url(#soft)">
+        <circle cx="110" cy="110" r="62" fill="url(#puffWarm)"/>
+        <circle cx="190" cy="85" r="78" fill="url(#puffWarm)"/>
+        <circle cx="280" cy="105" r="60" fill="url(#puffWarm)"/>
+        <circle cx="60" cy="150" r="44" fill="url(#puffWarm)"/>
+        <circle cx="150" cy="155" r="52" fill="url(#puffWarm)"/>
+        <circle cx="245" cy="155" r="50" fill="url(#puffWarm)"/>
+        <circle cx="335" cy="150" r="44" fill="url(#puffWarm)"/>
+      </g>
+    </symbol>
+    <symbol id="doodleCloud" viewBox="0 0 90 46">
+      <path d="M14 40c-8 0-12-6-10-12 2-5 8-7 12-5 1-9 9-15 18-13 4-7 15-8 21-2 6-4 16-1 17 7 8 0 12 7 10 13-1 4-5 7-10 7H14z"
+            fill="#fffaf9" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="stage">
+
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#" aria-label="wingly home">
+        <svg viewBox="0 0 34 34" aria-hidden="true">
+          <path d="M3 8c3 0 5 2 6 5l3 10 4-11c.6-1.6 1.4-2 2-2s1.4.4 2 2l4 11 3-10c1-3 3-5 6-5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22 9c2-4 6-6 10-6-1 3-3 6-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>wingly</span>
+      </a>
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#cards">Cards</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn-ghost" href="#start">Get started</a>
+      <button class="menu-btn" type="button" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </nav>
+
+    <!-- photoreal-ish corner clouds -->
+    <svg class="puff puff-tl" viewBox="0 0 400 220" aria-hidden="true"><use href="#cloud"/></svg>
+    <svg class="puff puff-br" viewBox="0 0 400 220" aria-hidden="true"><use href="#cloud"/></svg>
+
+    <!-- doodle clouds -->
+    <svg class="doodle doodle-1" viewBox="0 0 90 46" aria-hidden="true"><use href="#doodleCloud"/></svg>
+    <svg class="doodle doodle-2" viewBox="0 0 90 46" aria-hidden="true"><use href="#doodleCloud"/></svg>
+    <svg class="doodle doodle-3" viewBox="0 0 90 46" aria-hidden="true"><use href="#doodleCloud"/></svg>
+
+    <h1 class="headline rise"><span>Your finance</span><span>freedom</span></h1>
+
+    <!-- the figure on the cloud: drawn above the headline, the head overlaps FREEDOM -->
+    <div class="scene rise d1">
+      <svg viewBox="0 0 800 560" role="img" aria-label="A young man with wings lounging on a cloud, looking at his black card">
+        <!-- cloud shadow -->
+        <ellipse cx="410" cy="545" rx="290" ry="26" fill="#5e0a08" opacity=".35" filter="url(#shadow)"/>
+
+        <!-- back row of puffs -->
+        <g filter="url(#soft)">
+          <circle cx="180" cy="430" r="80" fill="url(#puff)"/>
+          <circle cx="660" cy="430" r="80" fill="url(#puff)"/>
+          <circle cx="295" cy="392" r="105" fill="url(#puff)"/>
+          <circle cx="545" cy="392" r="105" fill="url(#puff)"/>
+          <circle cx="420" cy="372" r="115" fill="url(#puff)"/>
+        </g>
+
+        <!-- wings (doodle) -->
+        <g stroke="#12052f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M505 182c26-44 70-92 150-112-2 26-14 42-34 50 20 4 26 22 8 34 14 10 8 28-14 30-20 14-62 20-110-2z" fill="#f5eeff" transform="rotate(-14 505 182)"/>
+          <path d="M505 182c26-44 70-92 150-112-2 26-14 42-34 50 20 4 26 22 8 34 14 10 8 28-14 30-20 14-62 20-110-2z" fill="#fffaf9"/>
+          <path d="M560 150c22-14 44-24 62-30M560 172c22-6 44-10 62-12M552 190c18 0 38 0 54-4" fill="none" stroke-width="2.4"/>
+        </g>
+
+        <!-- legs (thick strokes: outline first, fill on top) -->
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M412 296 L300 268 L206 304" stroke="#12052f" stroke-width="46"/>
+          <path d="M412 296 L300 268 L206 304" stroke="#d9c6ff" stroke-width="40"/>
+          <path d="M430 286 L322 214 L246 282" stroke="#12052f" stroke-width="46"/>
+          <path d="M430 286 L322 214 L246 282" stroke="#e6d9ff" stroke-width="40"/>
+          <path d="M318 222 l-6 14M296 272 l2 14" stroke="#12052f" stroke-width="2.4" opacity=".6"/>
+        </g>
+        <!-- sneakers -->
+        <g stroke="#12052f" stroke-width="3" stroke-linejoin="round">
+          <path d="M226 270c-10-6-28-4-36 8-6 9-4 18 6 20l44 2c8 0 10-10 4-16z" fill="#fffaf9"/>
+          <path d="M190 292c-4 4 0 8 6 8l46 2" fill="none"/>
+          <path d="M186 292c-10-6-28-4-36 8-6 9-4 18 6 20l44 2c8 0 10-10 4-16z" fill="#fffaf9"/>
+          <path d="M150 314c-4 4 0 8 6 8l46 2" fill="none"/>
+        </g>
+
+        <!-- back arm resting on the cloud -->
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M528 186 L584 262 L628 284" stroke="#12052f" stroke-width="40"/>
+          <path d="M528 186 L584 262 L628 284" stroke="#2a0a7a" stroke-width="34"/>
+        </g>
+        <circle cx="636" cy="288" r="13" fill="#e2a07a" stroke="#12052f" stroke-width="3"/>
+
+        <!-- torso: half-zip hoodie -->
+        <path d="M396 300 L470 292 L552 190 L512 140 L466 142 L446 166 Z" fill="#2a0a7a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M398 290 L468 282" stroke="#12052f" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- neck + collar -->
+        <path d="M474 120 L500 118 L504 146 L478 148 Z" fill="#e2a07a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M462 140 C474 128 500 126 516 136 L520 156 C502 148 478 150 462 160 Z" fill="#2a0a7a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M490 146 L484 196" stroke="#bd97fe" stroke-width="2.4" stroke-linecap="round"/>
+
+        <!-- head -->
+        <circle cx="486" cy="94" r="40" fill="#e9ac86" stroke="#12052f" stroke-width="3"/>
+        <path d="M520 96c8-2 12 8 6 14-3 3-6 3-8 2" fill="#e2a07a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M456 96c4 3 9 3 13 0" fill="none" stroke="#12052f" stroke-width="3" stroke-linecap="round"/>
+        <path d="M450 104c-4 6-4 10 2 12" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M458 124c5 2 10 1 14-3" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M450 88c4-4 10-5 16-3" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
+        <!-- curly hair -->
+        <g fill="#2b130d" stroke="#12052f" stroke-width="2.6">
+          <circle cx="526" cy="76" r="17"/>
+          <circle cx="518" cy="56" r="18"/>
+          <circle cx="498" cy="46" r="18"/>
+          <circle cx="476" cy="48" r="17"/>
+          <circle cx="458" cy="60" r="15"/>
+          <circle cx="508" cy="70" r="14"/>
+          <circle cx="532" cy="96" r="13"/>
+          <circle cx="490" cy="62" r="12"/>
+        </g>
+        <path d="M500 50c4 4 4 10 0 14M476 54c4 3 5 8 2 12M520 70c3 4 3 9 0 12" fill="none" stroke="#5a2f22" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- front arm holding the card -->
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M468 168 L420 236 L384 186" stroke="#12052f" stroke-width="40"/>
+          <path d="M468 168 L420 236 L384 186" stroke="#33108f" stroke-width="34"/>
+        </g>
+        <!-- black card -->
+        <g transform="rotate(-24 352 160)">
+          <rect x="314" y="136" width="84" height="54" rx="8" fill="#0d0326" stroke="#12052f" stroke-width="3"/>
+          <rect x="326" y="150" width="16" height="12" rx="3" fill="#bd97fe"/>
+          <rect x="326" y="172" width="42" height="4" rx="2" fill="#f5eeff" opacity=".5"/>
+        </g>
+        <circle cx="380" cy="180" r="14" fill="#e9ac86" stroke="#12052f" stroke-width="3"/>
+
+        <!-- front row of puffs: the cloud wraps around him -->
+        <g filter="url(#soft)">
+          <circle cx="245" cy="475" r="85" fill="url(#puff)"/>
+          <circle cx="575" cy="475" r="85" fill="url(#puff)"/>
+          <circle cx="330" cy="492" r="78" fill="url(#puff)"/>
+          <circle cx="495" cy="492" r="78" fill="url(#puff)"/>
+          <circle cx="412" cy="470" r="96" fill="url(#puff)"/>
+          <circle cx="400" cy="380" r="58" fill="url(#puff)"/>
+          <circle cx="470" cy="392" r="50" fill="url(#puff)"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="cta-wrap rise d2">
+      <a class="cta" id="start" href="#how">
+        Get started
+        <span class="arrow" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <!-- floating UI: spending power -->
+    <aside class="panel power rise d3" aria-label="Spending power">
+      <svg class="bird" viewBox="0 0 72 52" aria-hidden="true">
+        <path d="M14 38c-2-12 6-22 18-22 6 0 10 2 13 6l9-6-3 10c3 6 2 14-4 18-8 6-24 6-33-6z" fill="#fffaf9" stroke="#12052f" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M24 30c6-8 14-10 18-8-2 8-10 12-18 8z" fill="#bd97fe" stroke="#12052f" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="47" cy="24" r="2" fill="#12052f"/>
+        <path d="M54 26l8 2-8 3" fill="#f1a29c" stroke="#12052f" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M28 46v6M36 46v6" stroke="#12052f" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <div class="head">
+        <span class="label">Spending power</span>
+        <span class="pill">Active</span>
+      </div>
+      <p class="amount">1,206<small>USD</small></p>
+      <div class="vcard" id="cards">
+        <span class="t">Virtual Card</span>
+        <div class="row">
+          <span class="num">•••• 4441</span>
+          <span class="rings" aria-hidden="true"><i></i><i></i></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- floating UI: tiles -->
+    <div class="tiles rise d3">
+      <div class="panel tile">
+        <span class="ic" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+        </span>
+        <p>Open a bank card in 10 minutes</p>
+      </div>
+      <div class="panel split">
+        <h3>Share bills with friends</h3>
+        <p class="label sub">3 recipients</p>
+        <div class="row">
+          <div class="avatars" aria-label="Maya, Oskar and one more">
+            <span>M</span><span>O</span><span>+1</span>
+          </div>
+          <span class="sum">456<small>USD</small></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<main>
+  <section class="next" id="how" aria-labelledby="next-title">
+    <svg class="puff puff-next" viewBox="0 0 400 220" aria-hidden="true"><use href="#cloud"/></svg>
+    <div class="inner">
+      <h2 id="next-title">Give your money wings for payments that just land</h2>
+      <p class="lead">Open a virtual card, top it up and split the dinner bill before the dessert arrives</p>
+      <ul class="features" id="pricing">
+        <li>
+          <span class="n">01</span>
+          <h3>Card in 10 minutes</h3>
+          <p>Sign up, verify your ID and your virtual card is ready to pay online and in your phone wallet.</p>
+        </li>
+        <li>
+          <span class="n">02</span>
+          <h3>Split with friends</h3>
+          <p>Add the people at the table, pick the amounts and everyone gets a request in one tap.</p>
+        </li>
+        <li>
+          <span class="n">03</span>
+          <h3>Know your spending power</h3>
+          <p>One number that tells you what you can spend today, after bills and shared costs.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  wingly is a design concept · palette 60/30/10 on a Fibonacci scale
+</footer>
+
+</body>
+</html>
