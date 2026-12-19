@@ -283,7 +283,7 @@ svg { display: block; }
 .features p { margin-top: var(--f8); font-size: 16px; color: rgba(26, 5, 72, .78); }
 .puff-next { position: absolute; right: -144px; top: -34px; width: 377px; }
 
-footer { background: var(--pink-100); color: rgba(26, 5, 72, .7); font-size: 13px; text-align: center; padding: 0 var(--f21) var(--f34); }
+footer { background: var(--pink-100); padding-top: 0; color: rgba(26, 5, 72, .7); font-size: 13px; text-align: center; padding: 0 var(--f21) var(--f34); }
 
 /* ---------- entrance (one, short) ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -322,4 +322,55 @@ footer { background: var(--pink-100); color: rgba(26, 5, 72, .7); font-size: 13p
   .next { padding: var(--f55) var(--f21) var(--f89); }
   .features { grid-template-columns: 1fr; margin-top: var(--f55); }
   .puff-next { width: 220px; right: -100px; }
+}
+
+/* ---------- Cards ---------- */
+.cards-sec { background: var(--ink); color: var(--lav-50); padding: var(--f144) var(--f55); }
+.cards-sec .inner, .pricing .inner { max-width: 1220px; margin: 0 auto; }
+.cards-sec .inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--f89); align-items: center; }
+.cards-sec h2, .pricing h2 { font-weight: 500; font-size: clamp(34px, 4.2vw, 55px); line-height: 1.05; letter-spacing: -.03em; text-wrap: balance; }
+.cards-copy > p { margin-top: var(--f21); font-size: 18px; color: rgba(245, 238, 255, .72); max-width: 34em; }
+.perks { list-style: none; margin-top: var(--f34); display: grid; gap: var(--f21); }
+.perks li { display: grid; gap: var(--f3); padding-top: var(--f21); border-top: 1px solid rgba(245, 238, 255, .14); }
+.perks b { font-weight: 600; color: var(--pink); }
+.perks span { color: rgba(245, 238, 255, .72); }
+.card-stack { position: relative; height: 377px; }
+.c {
+  position: absolute; left: 50%; top: 50%; width: 340px; height: 212px; border-radius: var(--r-lg);
+  padding: var(--f21); display: flex; flex-direction: column; justify-content: space-between;
+  font-weight: 500; font-size: 15px; letter-spacing: .04em; font-variant-numeric: tabular-nums;
+  box-shadow: 0 var(--f21) var(--f55) rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+.c1 { transform: translate(-50%, -30%) rotate(-6deg); background: linear-gradient(135deg, var(--violet), var(--lav)); color: var(--white); }
+.c2 { transform: translate(-42%, -58%) rotate(5deg); background: linear-gradient(135deg, var(--red), var(--pink)); color: var(--white); }
+.c3 { transform: translate(-58%, -82%) rotate(-2deg); background: linear-gradient(135deg, var(--sky-800), var(--sky-500)); color: var(--white); }
+
+/* ---------- Pricing ---------- */
+.pricing { background: var(--pink-100); color: var(--ink); padding: var(--f144) var(--f55); }
+.pricing h2 { text-align: center; }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 377px)); justify-content: center; gap: var(--f21); margin-top: var(--f55); }
+.plan { background: var(--white); border-radius: var(--r-xl); padding: var(--f34); display: flex; flex-direction: column; box-shadow: 0 1px 0 rgba(26, 5, 72, .08); }
+.plan h3 { font-size: 21px; font-weight: 600; }
+.price { font-family: var(--display); font-size: 89px; line-height: 1; margin-top: var(--f13); font-variant-numeric: tabular-nums; }
+.price small { font-family: var(--text); font-size: 15px; margin-left: var(--f8); color: rgba(26, 5, 72, .66); }
+.plan ul { list-style: none; margin: var(--f21) 0 var(--f34); display: grid; gap: var(--f8); flex: 1; }
+.plan li { padding-left: var(--f21); position: relative; }
+.plan li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--pink); }
+.plan-btn {
+  display: inline-flex; justify-content: center; align-items: center; height: 55px; border-radius: 28px;
+  border: 1.5px solid var(--ink); font-weight: 600;
+  transition: background-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+.plan-btn:hover { background: var(--ink); color: var(--pink-100); }
+.plus { background: var(--ink); color: var(--lav-50); }
+.plus .price small { color: rgba(245, 238, 255, .66); }
+.plus .plan-btn { background: var(--pink); border-color: var(--pink); color: var(--ink); }
+.plus .plan-btn:hover { background: var(--pink-100); color: var(--ink); }
+
+@media (max-width: 900px) {
+  .cards-sec, .pricing { padding: var(--f89) var(--f21); }
+  .cards-sec .inner { grid-template-columns: 1fr; gap: var(--f55); }
+  .card-stack { height: 300px; }
+  .c { width: 260px; height: 162px; }
+  .plans { grid-template-columns: 1fr; }
 }
