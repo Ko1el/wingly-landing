@@ -89,101 +89,15 @@
 
     <!-- the figure on the cloud: drawn above the headline, the head overlaps FREEDOM -->
     <div class="scene rise d1">
-      <svg viewBox="0 0 800 560" role="img" aria-label="A young man with wings lounging on a cloud, looking at his black card">
-        <!-- cloud shadow -->
-        <ellipse cx="410" cy="545" rx="290" ry="26" fill="#5e0a08" opacity=".35" filter="url(#shadow)"/>
-
-        <!-- back row of puffs -->
-        <g filter="url(#soft)">
-          <circle cx="180" cy="430" r="80" fill="url(#puff)"/>
-          <circle cx="660" cy="430" r="80" fill="url(#puff)"/>
-          <circle cx="295" cy="392" r="105" fill="url(#puff)"/>
-          <circle cx="545" cy="392" r="105" fill="url(#puff)"/>
-          <circle cx="420" cy="372" r="115" fill="url(#puff)"/>
-        </g>
-
-        <!-- wings (doodle) -->
+      <!-- doodle wings behind his back -->
+      <svg class="wings" viewBox="0 0 200 160" aria-hidden="true">
         <g stroke="#12052f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-          <path d="M505 182c26-44 70-92 150-112-2 26-14 42-34 50 20 4 26 22 8 34 14 10 8 28-14 30-20 14-62 20-110-2z" fill="#f5eeff" transform="rotate(-14 505 182)"/>
-          <path d="M505 182c26-44 70-92 150-112-2 26-14 42-34 50 20 4 26 22 8 34 14 10 8 28-14 30-20 14-62 20-110-2z" fill="#fffaf9"/>
-          <path d="M560 150c22-14 44-24 62-30M560 172c22-6 44-10 62-12M552 190c18 0 38 0 54-4" fill="none" stroke-width="2.4"/>
-        </g>
-
-        <!-- legs (thick strokes: outline first, fill on top) -->
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M412 296 L300 268 L206 304" stroke="#12052f" stroke-width="46"/>
-          <path d="M412 296 L300 268 L206 304" stroke="#d9c6ff" stroke-width="40"/>
-          <path d="M430 286 L322 214 L246 282" stroke="#12052f" stroke-width="46"/>
-          <path d="M430 286 L322 214 L246 282" stroke="#e6d9ff" stroke-width="40"/>
-          <path d="M318 222 l-6 14M296 272 l2 14" stroke="#12052f" stroke-width="2.4" opacity=".6"/>
-        </g>
-        <!-- sneakers -->
-        <g stroke="#12052f" stroke-width="3" stroke-linejoin="round">
-          <path d="M226 270c-10-6-28-4-36 8-6 9-4 18 6 20l44 2c8 0 10-10 4-16z" fill="#fffaf9"/>
-          <path d="M190 292c-4 4 0 8 6 8l46 2" fill="none"/>
-          <path d="M186 292c-10-6-28-4-36 8-6 9-4 18 6 20l44 2c8 0 10-10 4-16z" fill="#fffaf9"/>
-          <path d="M150 314c-4 4 0 8 6 8l46 2" fill="none"/>
-        </g>
-
-        <!-- back arm resting on the cloud -->
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M528 186 L584 262 L628 284" stroke="#12052f" stroke-width="40"/>
-          <path d="M528 186 L584 262 L628 284" stroke="#2a0a7a" stroke-width="34"/>
-        </g>
-        <circle cx="636" cy="288" r="13" fill="#e2a07a" stroke="#12052f" stroke-width="3"/>
-
-        <!-- torso: half-zip hoodie -->
-        <path d="M396 300 L470 292 L552 190 L512 140 L466 142 L446 166 Z" fill="#2a0a7a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M398 290 L468 282" stroke="#12052f" stroke-width="2.4" stroke-linecap="round"/>
-        <!-- neck + collar -->
-        <path d="M474 120 L500 118 L504 146 L478 148 Z" fill="#e2a07a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M462 140 C474 128 500 126 516 136 L520 156 C502 148 478 150 462 160 Z" fill="#2a0a7a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M490 146 L484 196" stroke="#bd97fe" stroke-width="2.4" stroke-linecap="round"/>
-
-        <!-- head -->
-        <circle cx="486" cy="94" r="40" fill="#e9ac86" stroke="#12052f" stroke-width="3"/>
-        <path d="M520 96c8-2 12 8 6 14-3 3-6 3-8 2" fill="#e2a07a" stroke="#12052f" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M456 96c4 3 9 3 13 0" fill="none" stroke="#12052f" stroke-width="3" stroke-linecap="round"/>
-        <path d="M450 104c-4 6-4 10 2 12" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
-        <path d="M458 124c5 2 10 1 14-3" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
-        <path d="M450 88c4-4 10-5 16-3" fill="none" stroke="#12052f" stroke-width="2.6" stroke-linecap="round"/>
-        <!-- curly hair -->
-        <g fill="#2b130d" stroke="#12052f" stroke-width="2.6">
-          <circle cx="526" cy="76" r="17"/>
-          <circle cx="518" cy="56" r="18"/>
-          <circle cx="498" cy="46" r="18"/>
-          <circle cx="476" cy="48" r="17"/>
-          <circle cx="458" cy="60" r="15"/>
-          <circle cx="508" cy="70" r="14"/>
-          <circle cx="532" cy="96" r="13"/>
-          <circle cx="490" cy="62" r="12"/>
-        </g>
-        <path d="M500 50c4 4 4 10 0 14M476 54c4 3 5 8 2 12M520 70c3 4 3 9 0 12" fill="none" stroke="#5a2f22" stroke-width="2" stroke-linecap="round"/>
-
-        <!-- front arm holding the card -->
-        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M468 168 L420 236 L384 186" stroke="#12052f" stroke-width="40"/>
-          <path d="M468 168 L420 236 L384 186" stroke="#33108f" stroke-width="34"/>
-        </g>
-        <!-- black card -->
-        <g transform="rotate(-24 352 160)">
-          <rect x="314" y="136" width="84" height="54" rx="8" fill="#0d0326" stroke="#12052f" stroke-width="3"/>
-          <rect x="326" y="150" width="16" height="12" rx="3" fill="#bd97fe"/>
-          <rect x="326" y="172" width="42" height="4" rx="2" fill="#f5eeff" opacity=".5"/>
-        </g>
-        <circle cx="380" cy="180" r="14" fill="#e9ac86" stroke="#12052f" stroke-width="3"/>
-
-        <!-- front row of puffs: the cloud wraps around him -->
-        <g filter="url(#soft)">
-          <circle cx="245" cy="475" r="85" fill="url(#puff)"/>
-          <circle cx="575" cy="475" r="85" fill="url(#puff)"/>
-          <circle cx="330" cy="492" r="78" fill="url(#puff)"/>
-          <circle cx="495" cy="492" r="78" fill="url(#puff)"/>
-          <circle cx="412" cy="470" r="96" fill="url(#puff)"/>
-          <circle cx="400" cy="380" r="58" fill="url(#puff)"/>
-          <circle cx="470" cy="392" r="50" fill="url(#puff)"/>
+          <path d="M170 140c-26-44-70-92-150-112 2 26 14 42 34 50-20 4-26 22-8 34-14 10-8 28 14 30 20 14 62 20 110-2z" fill="#f5eeff" transform="rotate(14 170 140)"/>
+          <path d="M170 140c-26-44-70-92-150-112 2 26 14 42 34 50-20 4-26 22-8 34-14 10-8 28 14 30 20 14 62 20 110-2z" fill="#fffaf9"/>
+          <path d="M115 108c-22-14-44-24-62-30M115 130c-22-6-44-10-62-12M123 148c-18 0-38 0-54-4" fill="none" stroke-width="2.4"/>
         </g>
       </svg>
+      <img src="assets/hero-man.webp" width="1192" height="810" alt="A young man in a violet sweatshirt lounging on a big cloud, looking at his black card">
     </div>
 
     <div class="cta-wrap rise d2">
